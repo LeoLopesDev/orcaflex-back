@@ -6,11 +6,14 @@ import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
+import java.util.logging.Logger;
 
 @RestController
 @RequestMapping("/api/orcamentos")
 @RequiredArgsConstructor
 public class OrcamentoController {
+
+    private final Logger logger;
 
     private final OrcamentoService orcamentoService;
 
@@ -59,6 +62,7 @@ public class OrcamentoController {
 
     @GetMapping("/dashboard")
     public DashboardResponse dashboard() {
+        logger.info("Chegou nessa buceta aqui");
         return orcamentoService.obterDashboard(ContextoAutenticacao.empresaId());
     }
 

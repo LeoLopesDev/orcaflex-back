@@ -12,9 +12,9 @@
     </parent>
 
     <groupId>com.orcamentos</groupId>
-    <artifactId>orca-pro</artifactId>
+    <artifactId>orcaflex</artifactId>
     <version>0.1.0</version>
-    <name>orca-pro</name>
+    <name>orcaflex</name>
     <description>MVP de orcamentos para prestadores de servico</description>
 
     <properties>
