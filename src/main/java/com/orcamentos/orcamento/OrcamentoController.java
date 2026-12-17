@@ -13,7 +13,7 @@ import java.util.logging.Logger;
 @RequiredArgsConstructor
 public class OrcamentoController {
 
-    private final Logger logger;
+    private static final Logger logger = Logger.getLogger(OrcamentoController.class.getName());
 
     private final OrcamentoService orcamentoService;
 
